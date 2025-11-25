@@ -1,0 +1,621 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    width: 100%;
+    min-height: 100vh;
+    display: flex; /* permite colocar header e main lado a lado */
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* MENU LATERAL */
+header{
+    width: 20%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 10px;
+    position: fixed;       /* 🔥 Deixa fixo na lateral */
+    top: 0;
+    left: 0;
+
+    background-color: white;   /* Evita ficar transparente */
+    box-shadow: 2px 0 10px rgba(0,0,0,0.1); /* Sombra lateral */
+    z-index: 1000;  /* Garante que fique por cima */
+}
+
+.titleh{
+    width: 100%;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.t{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.t img{
+    width: 100px;
+    height: 100px;
+}
+
+.titleh h1{
+    font-size: 22px;
+    text-align: center;
+}
+
+.itensh{
+    width: 100%;
+    margin-top: 60px;
+}
+
+.itensh ul{
+    list-style: none;
+    width: 100%;
+}
+
+.card, .carda{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    padding: 10px 5px;
+    cursor: pointer;
+    padding: 20px;
+}
+
+.card i, .carda i{
+    font-size: 24px;
+    margin-right: 8px;
+}
+
+.card a, .carda a{
+    text-decoration: none;
+    color: black;
+    font-size: 15px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.carda{
+    background-color: aliceblue;
+}
+
+.card:hover{
+    background-color: #ff9d1d;
+    border-radius: 5px;
+}
+
+/* CONTEÚDO PRINCIPAL AO LADO DO MENU */
+main{
+    width: 80%;
+    min-height: 100vh;
+    padding: 30px;
+    background-color: aliceblue;
+    margin-left: 20%;
+}
+
+.title h1{
+    font-size: 25px;
+    color: #003c70;
+}
+
+.planta{
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+/* Container Principal do Apartamento (GRID) */
+.apartamento-novo {
+    width: 900px; /* Largura total ampliada */
+    height: 530px; /* Altura total */
+   
+    display: flex;
+    flex-direction: column;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3);
+    background-color: #fff;
+    /* Usando flex para garantir que as linhas ocupem as proporções definidas */
+    margin-top: 2%;
+    border-radius: 10px;
+}
+
+
+.container, .containerb {
+    display: flex;
+    gap: 10px;
+    padding: 19px;
+    align-items: flex-start;
+    width: 100%;
+}
+
+
+.col, .outros {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 40%;
+    height: 300px;
+}
+
+.col-meio {
+    display: flex;
+    gap: 10px;
+}
+
+.corredorc{
+    width: 100px;
+    height: 280px;
+}
+
+.box, .boxb,.boxo {
+
+    padding: 20px;
+    text-align: center;
+    font-size: 18px;
+    width: 100%;
+    height: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.boxo{
+    height: 100%;
+}
+
+.boxb{
+    height: 40%;
+}
+
+.small {
+    height: 50px;
+    width: 120px;
+}
+
+.grande-meio {
+    width: 300px;
+    height: 150px;
+}
+
+.corredor {
+    width: 300px;
+    height: 120px;
+}
+
+.baixo{
+    display: flex;
+    /* flex-direction: column; */
+    gap: 10px;
+    width: 100%;
+    height: 300px;
+    padding: 18px;
+}
+.boxs, .boxc{
+
+    padding: 20px;
+    text-align: center;
+    font-size: 18px;
+    width: 100%;
+    height: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.boxs,.boxc{
+    width: 50%;
+    height: 90%;
+}
+
+.box, .boxb, .boxo, .grande-meio, .corredor, .boxs, .boxc{
+    background-color: aliceblue;
+    border-radius: 5px;
+    box-shadow: 2px 2px 6px #a8b4bf;
+}
+
+.box:hover,
+.boxb:hover,
+.boxo:hover,
+.grande-meio:hover,
+.corredor:hover,
+.boxs:hover,
+.boxc:hover {
+    border: 3px solid #b6ddff;
+}
+
+
+/* Título principal */
+.titlem {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 8%;
+}
+
+.itenm {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.titlem i {
+    font-size: 35px;
+    color: #0066cc;
+}
+
+.titlem h1 {
+    font-size: 28px;
+    font-weight: 600;
+    color: #003c70;
+}
+
+.text p {
+    color: #003c70;
+    font-size: 15px;
+    opacity: 0.8;
+}
+
+/* ===================== */
+/* CARDS PRINCIPAIS */
+/* ===================== */
+
+.cardm {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 5%;
+}
+
+/* Sombras mais suaves */
+/* .cardm > div {
+   
+    padding: 20px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+} */
+
+/* ===================== */
+/* VALORES PRINCIPAIS */
+/* ===================== */
+
+.valores {
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 20px;
+}
+
+.info {
+    width: 40%;
+    height: 150px;
+    background: linear-gradient(135deg, #ffffff, #eef5ff);
+    border-radius: 18px;
+    box-shadow: 0px 6px 12px rgba(0,0,0,0.08);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: .3s ease;
+}
+
+.info:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 10px 18px rgba(0,0,0,0.12);
+}
+
+.info p {
+    margin: 5px 0;
+    font-size: 15px;
+    color: #003c70;
+}
+
+#valor, #valorReais {
+    font-size: 32px;
+    font-weight: 700;
+    color: #0055aa;
+}
+
+.junto {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.junto i {
+    font-size: 20px;
+    color: #0077d9;
+}
+
+/* ===================== */
+/* OUTROS CARDS (Gráfico, Consumo, Tarifa) */
+/* ===================== */
+.graficog{
+    width: 350px;
+    height: 350px;
+    margin: 0 auto;
+}
+.grafico, .consumo, .tarifa {
+    width: 85%;
+    background: #fff;
+    min-height: 250px;
+    border-radius: 20px;
+    margin-top: 25px;
+    box-shadow: 0px 4px 14px rgba(0,0,0,0.08);
+    transition: .3s;
+}
+
+.grafico:hover, .consumo:hover, .tarifa:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.12);
+}
+
+.grafico h2, .consumo h2, .tarifa h2 {
+    padding: 20px;
+    color: #003c70;
+    font-weight: 600;
+}
+
+/* Container geral da lista */
+#lista-consumo {
+    width: 100%;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+/* Bloco de cada cômodo */
+.bloco-comodo {
+    /* background: #f8faff; */
+    border-radius: 16px;
+    padding: 20px;
+    /* box-shadow: 0 4px 12px rgba(0,0,0,0.06); */
+    /* border: 1px solid #e6ecf5; */
+    transition: .3s ease;
+}
+
+.bloco-comodo:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.09);
+}
+
+/* Título do cômodo */
+.bloco-comodo h3 {
+    margin: 0;
+    font-size: 1.25rem;
+    color: #003c70;
+    font-weight: 700;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #d6e6ff;
+}
+
+/* Lista dos equipamentos */
+.bloco-comodo ul {
+    list-style: none;
+    margin: 15px 0 0 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Cada item da lista */
+.bloco-comodo ul li {
+    background: #ffffff;
+    padding: 14px 18px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    border: 1px solid #eef2f7;
+    font-size: 0.95rem;
+    color: #333;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    transition: .2s ease;
+}
+
+.bloco-comodo ul li:hover {
+    background: #eaf4ff;
+    border-color: #cce4ff;
+    transform: translateX(4px);
+}
+
+/* Nome do equipamento */
+.bloco-comodo ul li strong {
+    color: #003c70;
+    font-size: 1rem;
+}
+
+/* Potência e horas (a parte que fica após o —) */
+.bloco-comodo ul li span {
+    color: #555;
+    font-size: 0.9rem;
+}
+
+/* Ícone do filtro (aparelhos) */
+.aparelhos i {
+    color: #003c70;
+    font-size: 1.5rem;
+}
+
+
+
+/* Título de aparelhos */
+.aparelhos {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 20px;
+}
+
+.aparelhos i {
+    font-size: 24px;
+    color: #0066cc;
+}
+
+/* ===================== */
+/* TARIFA */
+/* ===================== */
+
+.tarifa {
+    position: relative;
+}
+
+.tarifa h2 {
+    color: #003c70;
+    margin-bottom: 10px;
+}
+
+.tarifa p {
+    margin-left: 20px;
+    font-size: 18px;
+    color: #003c70;
+}
+
+.tarifa select {
+    margin: 10px 20px 10px ;
+    width: 95%;
+    padding: 10px;
+    border-radius: 12px;
+    border: 1px solid #aac4dd;
+    font-size: 16px;
+    outline: none;
+    background: linear-gradient(to right, #f7faff, #eef4ff);
+    color: #003c70;
+    transition: .3s ease;
+    cursor: pointer;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+}
+
+
+/* Texto que mostra o valor da bandeira */
+#valor-bandeira {
+    margin-left: 20px;
+    margin-top: 5px;
+    padding: 10px 12px;
+    width: 85%;
+    font-size: 15px;
+    color: #000;
+    display: none;
+    transition: .3s ease;
+}
+
+#valor-bandeira.show {
+    display: block;
+}
+
+/* ==================== MODAL FUTURISTA ==================== */
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 999;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.55);
+    backdrop-filter: blur(6px);
+}
+
+/* CARD glassmorphism */
+.modal-content.glass {
+    background: #ffffff;
+
+    padding: 25px;
+    width: 450px;
+    margin: 9% auto;
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    animation: showModal .35s ease;
+}
+
+@keyframes showModal {
+    from { opacity: 0; transform: translateY(-25px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.modal-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.modal-top h2 {
+    color: #000000;
+}
+
+.close {
+    font-size: 32px;
+    cursor: pointer;
+    color: #000000;
+    transition: .3s;
+}
+
+.close:hover {
+    color: #000;
+    transform: scale(1.15);
+}
+
+/* Lista futurista */
+.equipamentos-lista {
+    margin-top: 20px;
+}
+
+.item-equip {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(53, 46, 46, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    padding: 10px 15px;
+    border-radius: 12px;
+    margin-bottom: 10px;
+    backdrop-filter: blur(12px);
+}
+
+.item-equip p {
+    color: #000000;
+}
+
+.item-actions i {
+    color: #000000;
+    font-size: 20px;
+    cursor: pointer;
+    margin-left: 10px;
+    transition: .25s;
+}
+
+.item-actions i:hover {
+    color: #ff9d1d;
+    transform: scale(1.2);
+}
+
+/* Botão neon */
+.btn-adicionar {
+    margin-top: 20px;
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 14px;
+    background: #ff9d1d;
+    color: white;
+    font-size: 1.1rem;
+    cursor: pointer;
+}
+
+
+
+
+
+
+
+
+

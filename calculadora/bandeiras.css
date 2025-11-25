@@ -1,0 +1,225 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    width: 100%;
+    min-height: 100vh;
+    display: flex; /* permite colocar header e main lado a lado */
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* MENU LATERAL */
+header{
+    width: 20%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 10px;
+    position: fixed;       /* 🔥 Deixa fixo na lateral */
+    top: 0;
+    left: 0;
+
+    background-color: white;   /* Evita ficar transparente */
+    box-shadow: 2px 0 10px rgba(0,0,0,0.1); /* Sombra lateral */
+    z-index: 1000;  /* Garante que fique por cima */
+}
+
+.titleh{
+    width: 100%;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.t{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.t img{
+    width: 100px;
+    height: 100px;
+}
+
+.titleh h1{
+    font-size: 22px;
+    text-align: center;
+}
+
+.itensh{
+    width: 100%;
+    margin-top: 60px;
+}
+
+.itensh ul{
+    list-style: none;
+    width: 100%;
+}
+
+.card, .carda{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    padding: 10px 5px;
+    cursor: pointer;
+    padding: 20px;
+}
+
+.card i, .carda i{
+    font-size: 24px;
+    margin-right: 8px;
+}
+
+.card a, .carda a{
+    text-decoration: none;
+    color: black;
+    font-size: 15px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.carda{
+    background-color: aliceblue;
+}
+
+.card:hover{
+    background-color: #ff9d1d;
+    border-radius: 5px;
+}
+
+/* ----------------------------------
+   ESTILO MODERNO DO MAIN
+----------------------------------- */
+
+main{
+    width: 80%;
+    min-height: 100vh;
+    margin-left: 20%;
+    padding: 50px 60px;
+    background: #f4f9ff;
+    
+}
+
+/* ====== HERO ====== */
+.hero {
+    /* text-align: center; */
+    padding: 60px 20px;
+    
+}
+
+.hero h1{
+    font-size: 42px;
+    font-weight: 800;
+    color: #003f7d;
+    letter-spacing: -1px;
+    margin-bottom: 10px;
+    position: relative;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+/* linha decorativa */
+.hero h1::after{
+    content: "";
+    width: 80px;
+    height: 4px;
+    background: #ff9d1d;
+    position: absolute;
+    left: 0;
+    bottom: -10px;
+    border-radius: 5px;
+}
+
+
+
+
+.hero p{
+    font-size: 18px;
+    color: #444;
+    max-width: 700px;
+    margin-top: 25px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ====== GRID ====== */
+.bandeiras-container {
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 20px;
+
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+/* ====== CARD (igual ao card-modern) ====== */
+.card-modern {
+    background: #ffffff;
+    padding: 28px;
+    border-radius: 18px;
+    box-shadow: 0 7px 20px rgba(0, 0, 0, 0.08);
+    border: 1px solid #dce9f7;
+    border-left: 6px solid #ff9d1d; 
+    transition: all 0.3s ease;
+}
+
+.card-modern:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.12);
+}
+
+/* ===== ICONES ===== */
+.icon {
+    font-size: 3rem;
+    border-radius: 50%;
+    padding: 15px;
+    display: inline-block;
+    margin-bottom: 12px;
+    transition: all 0.3s ease;
+}
+
+.card-modern:hover .icon {
+    transform: scale(1.06);
+}
+
+/* Cores */
+.verde {
+    background: #d5f7d5;
+    color: #19a819;
+}
+
+.amarela {
+    background: #fff7c8;
+    color: #c7a400;
+}
+
+.vermelha1 {
+    background: #ffd3d3;
+    color: #d64545;
+}
+
+.vermelha2 {
+    background: #f5bebe;
+    color: #b52525;
+}
+
+.escassez {
+    background: #e0d0ff;
+    color: #6a1fbf;
+}
+
+/* ===== TEXTOS ===== */
+.card-modern h2 {
+    color: #243b55;
+    font-size: 1.4rem;
+    margin-bottom: 10px;
+}
+
+.card-modern p {
+    color: #4c637a;
+    font-size: 1rem;
+    line-height: 1.5;
+}
